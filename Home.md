@@ -11,6 +11,7 @@ Este projeto faz parte de uma avaliação na disciplina Análise de Sistemas 2. 
 
 ## Funcionalidades
 ###Login
+
 Para ter acesso ao sistema, é necessário realizar login (admin) e colocar a senha (admin).
 
 O menu principal é composto pelos ícones de **Projetos** e **Consultas**, onde os cursos podem ser cadastrados e consultados respectivamente.
